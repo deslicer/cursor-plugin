@@ -1,0 +1,12 @@
+---
+description: Use when the user asks to list Fleet hosts or apps, search the App Registry, check app drift, inspect advisories, or list certificates through deslicer. Writes stay gated on the latest message.
+alwaysApply: false
+---
+
+# Deslicer Fleet, advisory, and certificate
+
+Follow `deslicer-fleet`, `deslicer-advisory`, or `deslicer-certificate`. These commands need a device session on `--deslicer-api-url`. A tools token is the wrong plane. Fleet host reads are `fleet hosts list`, `fleet hosts show`, `fleet hosts status`, and `fleet hosts shc`.
+
+Confirm the matching `deslicer schema --command` path succeeds on the binary you will execute. `--version` 1.9.1 is not enough. If `schema` lacks the path, stop.
+
+Do not pass `--yes` on `fleet apps install`, `advisory status`, `advisory remediate`, `advisory mitigate`, or `certificate deploy-plan` unless the user's latest message names that action. Do not issue certificates or approve drafted plans.

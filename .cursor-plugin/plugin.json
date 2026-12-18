@@ -1,0 +1,18 @@
+{
+  "name": "deslicer",
+  "displayName": "Deslicer",
+  "version": "0.2.5",
+  "description": "Drive the deslicer CLI from Cursor. Skills cover install, auth, repository setup, propose-and-inspect, GDI file onboarding, Fleet hosts and apps, advisories, certificates, and integrations. Approve, deploy, GDI writes, and --yes stay with the human.",
+  "author": {
+    "name": "Deslicer"
+  },
+  "homepage": "https://deslicer.ai",
+  "repository": "https://github.com/deslicer/cursor-plugin",
+  "license": "Apache-2.0",
+  "logo": "assets/icon.png",
+  "keywords": ["deslicer", "cli", "splunk", "change-plan", "gdi", "onboarding", "universal-forwarder", "fleet", "advisory", "certificate", "integration"],
+  "category": "developer-tools",
+  "skills": "./skills/",
+  "rules": "./rules/",
+  "commands": "./commands/"
+}

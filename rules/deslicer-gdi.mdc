@@ -1,0 +1,12 @@
+---
+description: Use when the user asks to onboard a UF or universal-forwarder file, ingest or monitor a log path, start guided data ingestion, or run deslicer gdi. GDI writes stay gated on the latest message.
+alwaysApply: false
+---
+
+# Deslicer GDI
+
+Follow the `deslicer-gdi` skill. GDI needs a device session on `--deslicer-api-url`. A tools token is the wrong plane.
+
+Confirm `deslicer schema --command "gdi inspect"` succeeds on the binary you will execute. `--version` 1.9.1 is not enough. If `schema` has no `gdi`, stop. Do not call `/api/cli/gdi` or `deslicer agent run` as a substitute.
+
+Do not run `gdi start`, `gdi resume`, `gdi discover`, `gdi rehearse`, or `gdi pilot start` unless the user's latest message names that action. Do not approve, decline, or open `reviewPath`. If inspect reports missing integrations, use `deslicer-integration` reads. Do not enable or add integrations unless the latest message names that action.

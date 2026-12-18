@@ -1,0 +1,12 @@
+---
+description: Use when the user asks to list, validate, enable, disable, or add Deslicer integrations, or to list tools for an integration. Writes stay gated on the latest message.
+alwaysApply: false
+---
+
+# Deslicer integration
+
+Follow `deslicer-integration`. These commands need a device session on `--deslicer-api-url`. A tools token is the wrong plane.
+
+Confirm `deslicer schema --command "integration list"` succeeds on the binary you will execute. `--version` 1.9.1 is not enough. If `schema` lacks the path, stop.
+
+Do not pass `--yes` on `integration enable`, `integration disable`, or `integration add` unless the user's latest message names that action. Never accept or print secrets. If add returns `ui_url`, hand that URL to the human.

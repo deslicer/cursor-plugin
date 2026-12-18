@@ -1,0 +1,17 @@
+---
+description: When a Deslicer config file is in scope, run the deslicer binary through the deslicer-cli skill. Do not approve, deploy, verify, start GDI writes, or pass --yes unless the user explicitly asked for that action in this turn.
+globs: .deslicer/**/*
+alwaysApply: false
+---
+
+# Deslicer CLI
+
+Use the `deslicer-cli` skill before any `deslicer` invocation. Pass `-o json` and `--no-input`. Branch on the process exit code and the stderr error envelope.
+
+`change plan` creates a plan. `change approve`, `change deploy`, `change reject`, and `change verify` run when invoked. Do not run them, and do not add `--yes`, unless the user's latest message names that action and the plan.
+
+GDI file onboarding uses the `deslicer-gdi` skill. Do not run `gdi start`, `gdi resume`, `gdi discover`, `gdi rehearse`, or `gdi pilot start` unless the user's latest message names that action.
+
+Fleet, advisory, certificate, and integration work uses `deslicer-fleet`, `deslicer-advisory`, `deslicer-certificate`, and `deslicer-integration`. Do not pass `--yes` on `fleet apps install`, `advisory status`, `advisory remediate`, `advisory mitigate`, `certificate deploy-plan`, `integration enable`, `integration disable`, or `integration add` unless the user's latest message names that action. A device session is required for those surfaces. A tools token is the wrong plane.
+
+Discover flags with `deslicer schema`. Do not pass `--log-format`. Do not print tokens or call the Observer HTTP API to bypass the CLI.

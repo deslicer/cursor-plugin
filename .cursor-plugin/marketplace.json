@@ -1,0 +1,19 @@
+{
+  "name": "deslicer",
+  "owner": {
+    "name": "Deslicer"
+  },
+  "metadata": {
+    "description": "Cursor plugin that drives the deslicer CLI for Splunk change plans, GDI onboarding, Fleet hosts and apps, advisories, certificates, and integrations.",
+    "version": "0.2.5"
+  },
+  "plugins": [
+    {
+      "name": "deslicer",
+      "source": "./",
+      "description": "Drive the deslicer CLI from Cursor. Skills cover install, auth, repository setup, propose-and-inspect, GDI file onboarding, Fleet hosts and apps, advisories, certificates, and integrations. Approve, deploy, GDI writes, and --yes stay with the human.",
+      "version": "0.2.5",
+      "category": "developer-tools"
+    }
+  ]
+}
